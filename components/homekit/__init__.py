@@ -111,7 +111,7 @@ async def to_code(config):
                     esp32.require_mbedtls_tls_extras(["CONFIG_MBEDTLS_ECDSA_DETERMINISTIC"])
                 add_idf_component(
                     name="HK-HomeKit-Lib",
-                    repo="https://github.com/rednblkx/HK-HomeKit-Lib.git",
+                    repo="https://github.com/PH89/DigitalDoorKey.git",
                     ref="f1b241c3755bd41ff00c2f80edf16f9c8f8c899d"
                 )
                 for conf in l.get("on_hk_success", []):

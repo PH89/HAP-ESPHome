@@ -68,38 +68,38 @@ async def to_code(config):
     )
     add_idf_component(
         name="esp_hap_core",
-        repo="https://github.com/rednblkx/esp-homekit-sdk",
-        ref="esphome",
+        repo="https://github.com/PH89/esp-homekit-sdk",
+        ref="3dd4beadade7c75d09b74a31cb397e9cdccf0237",
         path="components/homekit/esp_hap_core"
     )
     add_idf_component(
         name="esp_hap_apple_profiles",
-        repo="https://github.com/rednblkx/esp-homekit-sdk",
-        ref="esphome",
+        repo="https://github.com/PH89/esp-homekit-sdk",
+        ref="3dd4beadade7c75d09b74a31cb397e9cdccf0237",
         path="components/homekit/esp_hap_apple_profiles"
     )
     add_idf_component(
         name="esp_hap_extras",
-        repo="https://github.com/rednblkx/esp-homekit-sdk",
-        ref="esphome",
+        repo="https://github.com/PH89/esp-homekit-sdk",
+        ref="3dd4beadade7c75d09b74a31cb397e9cdccf0237",
         path="components/homekit/esp_hap_extras"
     )
     add_idf_component(
         name="esp_hap_platform",
-        repo="https://github.com/rednblkx/esp-homekit-sdk",
-        ref="esphome",
+        repo="https://github.com/PH89/esp-homekit-sdk",
+        ref="3dd4beadade7c75d09b74a31cb397e9cdccf0237",
         path="components/homekit/esp_hap_platform"
     )
     add_idf_component(
         name="hkdf-sha",
-        repo="https://github.com/rednblkx/esp-homekit-sdk",
-        ref="esphome",
+        repo="https://github.com/PH89/esp-homekit-sdk",
+        ref="3dd4beadade7c75d09b74a31cb397e9cdccf0237",
         path="components/homekit/hkdf-sha"
     )
     add_idf_component(
         name="mu_srp",
-        repo="https://github.com/rednblkx/esp-homekit-sdk",
-        ref="esphome",
+        repo="https://github.com/PH89/esp-homekit-sdk",
+        ref="3dd4beadade7c75d09b74a31cb397e9cdccf0237",
         path="components/homekit/mu_srp"
     )
     info_temp = []
